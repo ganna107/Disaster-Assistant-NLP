@@ -1,0 +1,7 @@
+{
+  "Logistic Regression": 0.55,
+  "Linear SVM": 0.5,
+  "Naive Bayes": 0.825,
+  "LSTM": 0.225,
+  "BiLSTM": 0.225
+}
