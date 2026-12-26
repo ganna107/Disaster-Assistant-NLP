@@ -1,0 +1,131 @@
+{
+  "country": "Egypt",
+  "language": "en",
+  "purpose": "Academic retrieval knowledge base; not training data or an approved emergency service.",
+  "notice": "Do not delay contacting emergency services. Follow local authorities and dispatchers. Guidance is adapted from cited sources and requires local expert review before public deployment.",
+  "fallback": "If classification is uncertain, show the emergency directory and allow manual selection. Never infer that a situation is safe.",
+  "entries": [
+    {
+      "category": "fire",
+      "contact_categories": [
+        "fire"
+      ],
+      "instructions": [
+        "Leave through a safe exit and remain outside.",
+        "Use stairs rather than elevators.",
+        "Contact the fire service from safety."
+      ],
+      "source_url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/fire/if-a-fire-starts.html/",
+      "review_status": "source_based_draft",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "category": "earthquake",
+      "contact_categories": [
+        "general"
+      ],
+      "instructions": [
+        "During shaking, lower yourself, protect your head and neck, and hold onto sturdy shelter if available.",
+        "Keep clear of windows.",
+        "Follow local authorities after shaking stops."
+      ],
+      "source_url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/earthquake.html",
+      "review_status": "source_based_draft",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "category": "flood",
+      "contact_categories": [
+        "general"
+      ],
+      "instructions": [
+        "Move to higher ground if flooding threatens.",
+        "Avoid crossing floodwater on foot or in a vehicle.",
+        "Follow official evacuation directions."
+      ],
+      "source_url": "https://www.redcross.org/local/az-nm/about-us/news-and-events/press-releases/how-to-prepare-for-flooding.html",
+      "review_status": "source_based_draft",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "category": "storm",
+      "contact_categories": [
+        "general"
+      ],
+      "instructions": [
+        "Seek shelter inside a substantial building during thunder and lightning.",
+        "Keep away from damaged electrical lines."
+      ],
+      "source_url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/thunderstorm.html",
+      "review_status": "source_based_draft",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "category": "electricity",
+      "contact_categories": [
+        "electricity"
+      ],
+      "instructions": [
+        "Keep clear of fallen electrical wires.",
+        "Notify the electricity service."
+      ],
+      "source_url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/thunderstorm.html",
+      "review_status": "source_based_draft",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "category": "gas_leak",
+      "contact_categories": [
+        "gas_leak",
+        "fire"
+      ],
+      "instructions": [
+        "Leave the affected building immediately.",
+        "Contact emergency services from a safe place away from the suspected leak."
+      ],
+      "source_url": "https://www.redcross.org/get-help/disaster-relief-and-recovery-services/home-structural-elements.html",
+      "review_status": "source_based_draft",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "category": "medical",
+      "contact_categories": [
+        "medical"
+      ],
+      "instructions": [
+        "Make sure the scene is safe before approaching.",
+        "Contact the ambulance service immediately for life-threatening symptoms.",
+        "Follow the emergency dispatcher’s guidance."
+      ],
+      "source_url": "https://www.redcross.org/take-a-class/resources/articles/the-three-cs-of-first-aid-check-call-care",
+      "review_status": "source_based_draft",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "category": "security",
+      "contact_categories": [
+        "security"
+      ],
+      "instructions": [
+        "Contact police immediately if a crime is ongoing or someone faces immediate danger."
+      ],
+      "source_url": "https://www.met.police.uk/ro/report/ocr/af/how-to-report-a-crime/?stepid=1",
+      "review_status": "source_based_draft",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "category": "building_damage",
+      "contact_categories": [
+        "general",
+        "fire"
+      ],
+      "instructions": [
+        "Stay outside damaged buildings until authorities confirm entry is safe.",
+        "Avoid unstable structural elements."
+      ],
+      "source_url": "https://www.redcross.org/get-help/disaster-relief-and-recovery-services/home-structural-elements.html",
+      "review_status": "source_based_draft",
+      "checked_date": "2026-12-11"
+    }
+  ]
+}

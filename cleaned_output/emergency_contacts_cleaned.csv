@@ -1,0 +1,11 @@
+category,authority,hotline,keywords,scope,country,source_url,additional_source_url,checked_date
+security,Emergency Police,122,theft|robbery|burglary|assault|intruder,Immediate crime or threat,Egypt,https://www.gov.uk/foreign-travel-advice/egypt/getting-help,https://kfs.gov.eg/index.php/directory,2026-12-11
+medical,Ambulance,123,injured|unconscious|breathing difficulty|medical help,Medical emergency,Egypt,https://www.gov.uk/foreign-travel-advice/egypt/getting-help,https://kfs.gov.eg/index.php/directory,2026-12-11
+fire,Fire Department,180,fire|flames|building fire|smoke,Fire or rescue emergency,Egypt,https://www.gov.uk/foreign-travel-advice/egypt/getting-help,https://kfs.gov.eg/index.php/directory,2026-12-11
+gas_leak,Natural Gas Emergency,129,gas leak|smell of gas|gas odor,Suspected natural gas leak,Egypt,https://www.orange.eg/en/help/emergency-numbers,https://kfs.gov.eg/index.php/directory,2026-12-11
+electricity,Electricity Emergency,121,fallen power line|electrical fault|power outage,Electricity faults; injuries also require ambulance,Egypt,https://www.orange.eg/en/help/emergency-numbers,https://kfs.gov.eg/index.php/directory,2026-12-11
+traffic,Traffic Police,128,road accident|car crash|collision,Traffic incident; injuries also require ambulance,Egypt,https://www.orange.eg/en/help/emergency-numbers,https://kfs.gov.eg/index.php/directory,2026-12-11
+general,General Emergency,112,emergency|disaster,General emergency directory entry,Egypt,https://kfs.gov.eg/index.php/directory,,2026-12-11
+water_utility,Drinking Water Service,125,water outage|water pipe leak,"Utility service, not flood rescue",Egypt,https://kfs.gov.eg/index.php/directory,,2026-12-11
+child_protection,Child Helpline,16000,child abuse|child neglect,Support line; immediate danger requires police,Egypt,https://kfs.gov.eg/index.php/directory,,2026-12-11
+tourist_police,Tourist Police,126,tourist assistance|tourist crime,Tourist police assistance,Egypt,https://www.gov.uk/foreign-travel-advice/egypt/getting-help,https://kfs.gov.eg/index.php/directory,2026-12-11
